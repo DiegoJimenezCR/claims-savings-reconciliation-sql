@@ -12,3 +12,44 @@ Payment integrity means making sure a health plan pays doctors and hospitals the
 
 > All data in this project is synthetic. The health plan, providers, members and claims are fictional.
 
+
+## How the data flows
+
+```mermaid
+flowchart LR
+    subgraph S["Sources"]
+        A1["Claims system"]
+        A2["Finance ledger"]
+    end
+    subgraph D["Database (SQL Server)"]
+        B1["3 reference tables"]
+        B2["3 event tables"]
+        B3["1 finance table"]
+    end
+    subgraph AN["Analysis (SQL)"]
+        C1["Monthly reports"]
+        C2["Data checks"]
+        C3["Reconciliation"]
+    end
+    subgraph R["Reporting"]
+        E1["Views"]
+        E2["Dashboard"]
+    end
+    S --> D --> AN --> R
+```
+
+## The tables
+
+```mermaid
+flowchart LR
+    DB["Database"] --> REF["Reference lists"]
+    DB --> OPS["Operations events"]
+    DB --> FIN["Finance system"]
+    REF --> P["providers<br/>one doctor or clinic"]
+    REF --> M["members<br/>one patient"]
+    REF --> RU["edit_rules<br/>one rule"]
+    OPS --> C["claims<br/>one bill"]
+    OPS --> CE["claim_edits<br/>one rule catch"]
+    OPS --> OP["overpayments<br/>one overpaid claim"]
+    FIN --> FL["finance_ledger<br/>one accounting entry"]
+```
