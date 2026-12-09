@@ -1,0 +1,11 @@
+rule_id,rule_code,rule_name,rule_category,effective_date,is_active
+1,NCCI-PTP,NCCI procedure-to-procedure bundling,Bundling,2023-01-31,1
+2,MUE-UNITS,Medically unlikely units exceeded,Units,2023-03-02,1
+3,DUP-CLAIM,Exact duplicate claim,Duplicate,2023-04-01,1
+4,DUP-LINE,Duplicate line on the same day,Duplicate,2023-05-01,1
+5,MOD-25,Modifier 25 not supported,Modifier,2023-05-31,1
+6,MOD-59,Modifier 59 misuse,Modifier,2023-06-30,0
+7,AGE-PROC,Procedure not valid for member age,Clinical,2023-07-30,1
+8,GENDER-PROC,Procedure not valid for member gender,Clinical,2023-08-29,1
+9,ASST-SURG,Assistant surgeon not allowed,Payment Policy,2023-09-28,1
+10,GLOBAL-SURG,Visit inside global surgery period,Payment Policy,2023-10-28,1

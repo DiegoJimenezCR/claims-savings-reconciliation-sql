@@ -1,0 +1,51 @@
+provider_id,provider_name,npi,specialty,state
+1,Provider 001 Medical Group,1000000001,Cardiology,FL
+2,Provider 002 Medical Group,1000000002,Dermatology,TX
+3,Provider 003 Medical Group,1000000003,Radiology,TX
+4,Provider 004 Medical Group,1000000004,Cardiology,AZ
+5,Provider 005 Medical Group,1000000005,Cardiology,AZ
+6,Provider 006 Medical Group,1000000006,Physical Therapy,FL
+7,Provider 007 Medical Group,1000000007,Family Medicine,FL
+8,Provider 008 Medical Group,1000000008,Radiology,TX
+9,Provider 009 Medical Group,1000000009,Family Medicine,AZ
+10,Provider 010 Medical Group,1000000010,Radiology,AZ
+11,Provider 011 Medical Group,1000000011,Physical Therapy,TX
+12,Provider 012 Medical Group,1000000012,Laboratory,AZ
+13,Provider 013 Medical Group,1000000013,Dermatology,FL
+14,Provider 014 Medical Group,1000000014,Orthopedics,NC
+15,Provider 015 Medical Group,1000000015,Pediatrics,GA
+16,Provider 016 Medical Group,1000000016,Orthopedics,TX
+17,Provider 017 Medical Group,1000000017,Pediatrics,FL
+18,Provider 018 Medical Group,1000000018,Cardiology,NC
+19,Provider 019 Medical Group,1000000019,Cardiology,GA
+20,Provider 020 Medical Group,1000000020,Pediatrics,AZ
+21,Provider 021 Medical Group,1000000021,Dermatology,FL
+22,Provider 022 Medical Group,1000000022,Laboratory,AZ
+23,Provider 023 Medical Group,1000000023,Cardiology,NC
+24,Provider 024 Medical Group,1000000024,Cardiology,AZ
+25,Provider 025 Medical Group,1000000025,Dermatology,AZ
+26,Provider 026 Medical Group,1000000026,Pediatrics,AZ
+27,Provider 027 Medical Group,1000000027,Radiology,FL
+28,Provider 028 Medical Group,1000000028,Family Medicine,TX
+29,Provider 029 Medical Group,1000000029,Dermatology,FL
+30,Provider 030 Medical Group,1000000030,Radiology,FL
+31,Provider 031 Medical Group,1000000031,Physical Therapy,GA
+32,Provider 032 Medical Group,1000000032,Laboratory,GA
+33,Provider 033 Medical Group,1000000033,Orthopedics,GA
+34,Provider 034 Medical Group,1000000034,Pediatrics,TX
+35,Provider 035 Medical Group,1000000035,Dermatology,FL
+36,Provider 036 Medical Group,1000000036,Orthopedics,AZ
+37,Provider 037 Medical Group,1000000037,Radiology,TX
+38,Provider 038 Medical Group,1000000038,Laboratory,NC
+39,Provider 039 Medical Group,1000000039,Dermatology,AZ
+40,Provider 040 Medical Group,1000000040,Radiology,GA
+41,Provider 041 Medical Group,1000000041,Family Medicine,TX
+42,Provider 042 Medical Group,1000000042,Family Medicine,GA
+43,Provider 043 Medical Group,1000000043,Physical Therapy,GA
+44,Provider 044 Medical Group,1000000044,Cardiology,TX
+45,Provider 045 Medical Group,1000000045,Pediatrics,TX
+46,Provider 046 Medical Group,1000000046,Laboratory,NC
+47,Provider 047 Medical Group,1000000047,Laboratory,TX
+48,Provider 048 Medical Group,1000000048,Dermatology,TX
+49,Provider 049 Medical Group,1000000049,Radiology,AZ
+50,Provider 050 Medical Group,1000000050,Dermatology,AZ

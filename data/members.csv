@@ -1,0 +1,501 @@
+member_id,first_name,last_name,date_of_birth,gender,state,plan_type
+100001,Laura,Moore,1975-10-31,M,TX,PPO
+100002,Emma,Rodriguez,1948-02-26,F,FL,PPO
+100003,Ana,Davis,1993-07-04,F,NC,Medicare Advantage
+100004,Luis,Rodriguez,1987-06-21,M,AZ,HMO
+100005,James,Wilson,2007-05-13,M,GA,HMO
+100006,Sofia,Davis,1954-03-10,M,FL,EPO
+100007,Emma,Johnson,1985-07-18,F,GA,PPO
+100008,Ana,Martinez,2008-05-28,F,AZ,HMO
+100009,Luis,Martinez,1983-11-01,F,FL,EPO
+100010,Sofia,Lopez,1945-03-13,F,AZ,HMO
+100011,James,Rodriguez,2013-03-17,F,AZ,PPO
+100012,Ana,Rodriguez,1989-04-28,F,GA,Medicare Advantage
+100013,John,Wilson,2007-10-04,F,GA,Medicare Advantage
+100014,David,Rodriguez,2020-09-15,M,FL,PPO
+100015,John,Garcia,1970-05-01,F,AZ,PPO
+100016,Luis,Lopez,1940-08-23,F,FL,PPO
+100017,James,Smith,2017-02-13,M,FL,PPO
+100018,Sofia,Rodriguez,1959-03-22,F,AZ,Medicare Advantage
+100019,John,Rodriguez,2012-06-11,M,TX,HMO
+100020,James,Davis,1971-10-14,M,NC,Medicare Advantage
+100021,Maria,Garcia,1945-06-09,M,GA,HMO
+100022,John,Lopez,1957-01-23,M,TX,Medicare Advantage
+100023,Ana,Brown,1981-07-03,F,FL,Medicare Advantage
+100024,Emma,Garcia,1944-07-15,F,FL,PPO
+100025,Ana,Davis,1983-07-27,M,TX,Medicare Advantage
+100026,Maria,Johnson,1973-12-31,F,NC,EPO
+100027,Carlos,Brown,1977-12-13,M,TX,PPO
+100028,Sofia,Lopez,1945-03-31,F,GA,HMO
+100029,Maria,Moore,1982-10-10,F,FL,HMO
+100030,Ana,Garcia,1993-05-20,F,TX,Medicare Advantage
+100031,James,Moore,1962-02-01,F,AZ,HMO
+100032,Laura,Moore,1990-09-16,M,GA,PPO
+100033,David,Lopez,1963-10-30,M,TX,EPO
+100034,Carlos,Martinez,2007-06-15,F,FL,Medicare Advantage
+100035,Luis,Moore,1948-12-20,F,AZ,PPO
+100036,Emma,Brown,1951-11-19,M,FL,PPO
+100037,David,Brown,1954-02-25,M,AZ,EPO
+100038,Luis,Wilson,1940-09-13,M,FL,PPO
+100039,Sofia,Garcia,2019-10-27,F,AZ,PPO
+100040,Sofia,Brown,1994-04-06,F,GA,PPO
+100041,Sofia,Wilson,1983-10-30,M,FL,HMO
+100042,Laura,Brown,1943-12-15,F,GA,PPO
+100043,Sofia,Johnson,2006-07-01,M,AZ,Medicare Advantage
+100044,Emma,Smith,1950-01-13,F,TX,HMO
+100045,David,Moore,1989-07-27,F,NC,PPO
+100046,Maria,Brown,1972-09-17,F,GA,PPO
+100047,John,Garcia,1971-09-24,M,AZ,PPO
+100048,John,Johnson,2011-10-05,F,NC,HMO
+100049,Ana,Martinez,2010-03-11,M,TX,EPO
+100050,Ana,Garcia,1974-04-27,F,NC,PPO
+100051,John,Rodriguez,1971-05-15,M,TX,PPO
+100052,Maria,Lopez,1975-09-30,M,GA,HMO
+100053,Sofia,Martinez,1997-07-20,M,AZ,EPO
+100054,Maria,Garcia,2018-09-06,M,TX,EPO
+100055,Maria,Garcia,1993-07-09,M,GA,EPO
+100056,Laura,Moore,1985-11-18,F,NC,PPO
+100057,Sofia,Smith,2003-08-03,M,FL,PPO
+100058,David,Davis,1946-04-11,M,AZ,EPO
+100059,James,Brown,1985-06-30,M,NC,EPO
+100060,Laura,Brown,1989-09-26,F,TX,Medicare Advantage
+100061,Laura,Johnson,1995-03-22,M,NC,HMO
+100062,Sofia,Brown,1958-11-09,M,AZ,EPO
+100063,Carlos,Rodriguez,1979-09-01,F,AZ,Medicare Advantage
+100064,Ana,Garcia,1965-06-17,M,FL,PPO
+100065,Sofia,Lopez,2012-05-11,F,TX,HMO
+100066,Maria,Lopez,1982-08-17,F,NC,Medicare Advantage
+100067,Luis,Lopez,2004-06-11,M,NC,Medicare Advantage
+100068,John,Johnson,1998-11-09,F,FL,Medicare Advantage
+100069,John,Johnson,2012-02-21,M,FL,PPO
+100070,James,Rodriguez,1951-12-18,M,AZ,EPO
+100071,Carlos,Moore,2013-02-12,M,AZ,Medicare Advantage
+100072,Ana,Rodriguez,1980-05-17,M,TX,EPO
+100073,Emma,Rodriguez,1996-03-24,F,GA,Medicare Advantage
+100074,James,Brown,1961-01-13,M,GA,EPO
+100075,Emma,Garcia,1952-05-31,F,TX,Medicare Advantage
+100076,Ana,Lopez,1945-10-05,M,NC,EPO
+100077,Emma,Rodriguez,1977-04-20,F,TX,Medicare Advantage
+100078,Laura,Moore,2002-05-25,F,AZ,Medicare Advantage
+100079,Carlos,Smith,1971-07-23,M,NC,Medicare Advantage
+100080,Emma,Wilson,2011-10-05,F,NC,PPO
+100081,Sofia,Davis,1983-07-27,F,NC,EPO
+100082,Laura,Johnson,2015-05-28,M,TX,HMO
+100083,Laura,Moore,1990-08-19,F,FL,Medicare Advantage
+100084,Ana,Rodriguez,1956-04-20,F,GA,Medicare Advantage
+100085,David,Lopez,1980-10-16,M,GA,Medicare Advantage
+100086,Sofia,Davis,1962-08-19,F,NC,HMO
+100087,Emma,Smith,1971-05-25,F,FL,HMO
+100088,Maria,Lopez,1957-11-19,F,AZ,PPO
+100089,John,Johnson,1982-06-26,F,AZ,PPO
+100090,Carlos,Brown,2008-10-19,M,TX,HMO
+100091,Ana,Brown,1949-09-12,F,GA,Medicare Advantage
+100092,Laura,Lopez,1946-10-26,F,FL,EPO
+100093,Luis,Garcia,2011-06-07,F,GA,Medicare Advantage
+100094,David,Garcia,1985-05-23,M,FL,Medicare Advantage
+100095,Carlos,Garcia,1978-11-22,M,NC,PPO
+100096,Laura,Johnson,2005-10-31,M,AZ,Medicare Advantage
+100097,Carlos,Davis,2014-01-29,M,GA,PPO
+100098,James,Brown,2019-02-04,M,TX,Medicare Advantage
+100099,Luis,Moore,1999-12-12,M,GA,HMO
+100100,Carlos,Martinez,1956-04-24,M,TX,EPO
+100101,Sofia,Martinez,1965-02-01,M,AZ,HMO
+100102,Emma,Lopez,1947-09-06,F,NC,Medicare Advantage
+100103,Emma,Lopez,2001-12-15,M,NC,Medicare Advantage
+100104,Maria,Garcia,1966-05-25,F,NC,PPO
+100105,Sofia,Moore,1973-02-08,M,AZ,EPO
+100106,Laura,Wilson,1969-09-04,M,NC,EPO
+100107,Sofia,Brown,1960-09-06,F,TX,EPO
+100108,James,Wilson,2008-05-18,F,TX,PPO
+100109,Carlos,Brown,2005-01-02,M,FL,PPO
+100110,Sofia,Lopez,1972-05-17,F,GA,HMO
+100111,Emma,Johnson,1964-08-10,F,FL,EPO
+100112,Ana,Rodriguez,1949-03-15,F,AZ,EPO
+100113,Carlos,Rodriguez,1979-07-08,M,TX,HMO
+100114,Sofia,Rodriguez,1950-03-27,F,NC,Medicare Advantage
+100115,James,Moore,1996-06-20,F,TX,PPO
+100116,Luis,Brown,1947-08-23,F,FL,Medicare Advantage
+100117,Luis,Moore,2010-12-09,F,AZ,Medicare Advantage
+100118,Carlos,Rodriguez,1966-09-04,M,GA,HMO
+100119,Luis,Garcia,2008-06-05,F,TX,EPO
+100120,James,Johnson,1961-07-08,F,AZ,HMO
+100121,Ana,Smith,1976-08-25,M,AZ,Medicare Advantage
+100122,Sofia,Smith,1960-10-07,M,GA,Medicare Advantage
+100123,James,Lopez,1963-09-25,F,NC,HMO
+100124,Emma,Lopez,1998-02-06,F,GA,PPO
+100125,James,Smith,1954-11-19,M,AZ,EPO
+100126,Carlos,Garcia,1982-01-18,M,NC,EPO
+100127,Emma,Wilson,1984-04-19,M,FL,HMO
+100128,Laura,Martinez,1994-02-28,M,FL,HMO
+100129,John,Moore,1992-09-02,F,GA,HMO
+100130,Ana,Rodriguez,1986-07-23,M,GA,PPO
+100131,Luis,Davis,1996-12-12,M,FL,Medicare Advantage
+100132,David,Davis,1969-11-25,M,FL,PPO
+100133,David,Davis,2002-03-26,M,GA,Medicare Advantage
+100134,Emma,Smith,1980-10-20,F,GA,EPO
+100135,David,Garcia,2009-04-22,M,AZ,HMO
+100136,Emma,Rodriguez,1977-01-27,F,TX,EPO
+100137,Luis,Rodriguez,1996-02-09,M,FL,PPO
+100138,Sofia,Wilson,1951-10-03,M,NC,Medicare Advantage
+100139,James,Smith,1996-07-09,F,TX,EPO
+100140,Emma,Smith,1989-07-18,M,FL,PPO
+100141,James,Rodriguez,1950-07-16,F,NC,EPO
+100142,Emma,Brown,1977-04-10,M,NC,PPO
+100143,Carlos,Wilson,1952-12-22,M,TX,PPO
+100144,James,Brown,2009-04-27,M,GA,EPO
+100145,Maria,Brown,2005-02-19,M,AZ,Medicare Advantage
+100146,Ana,Rodriguez,1988-04-26,M,GA,EPO
+100147,Emma,Wilson,1973-11-03,M,GA,PPO
+100148,John,Moore,1974-05-11,F,NC,HMO
+100149,David,Rodriguez,2003-04-08,M,NC,PPO
+100150,Carlos,Smith,1951-04-29,M,FL,Medicare Advantage
+100151,James,Wilson,2021-09-05,M,FL,PPO
+100152,Laura,Johnson,1946-09-17,M,GA,EPO
+100153,Luis,Davis,1998-04-19,F,GA,Medicare Advantage
+100154,David,Rodriguez,2018-04-07,F,AZ,HMO
+100155,John,Brown,1960-05-29,F,NC,HMO
+100156,James,Rodriguez,1954-12-04,M,FL,HMO
+100157,David,Smith,1966-04-27,M,GA,Medicare Advantage
+100158,Ana,Lopez,1987-08-27,M,AZ,PPO
+100159,Ana,Johnson,1947-01-31,M,AZ,PPO
+100160,Carlos,Moore,1952-11-02,F,NC,EPO
+100161,Carlos,Brown,1999-10-29,F,NC,EPO
+100162,Emma,Johnson,1946-08-17,M,GA,EPO
+100163,Laura,Brown,1980-12-25,M,TX,Medicare Advantage
+100164,Carlos,Garcia,1961-04-12,M,AZ,EPO
+100165,Luis,Brown,2002-09-25,M,FL,Medicare Advantage
+100166,Sofia,Smith,1990-10-09,F,AZ,Medicare Advantage
+100167,Sofia,Lopez,1994-06-18,M,TX,PPO
+100168,Luis,Brown,2000-10-20,F,FL,HMO
+100169,Sofia,Rodriguez,1942-12-29,M,TX,HMO
+100170,Sofia,Martinez,2007-01-22,M,TX,PPO
+100171,Ana,Wilson,2018-08-18,M,AZ,EPO
+100172,Ana,Brown,2022-01-01,M,GA,EPO
+100173,James,Rodriguez,1946-10-03,F,TX,Medicare Advantage
+100174,Emma,Martinez,1948-02-07,M,FL,EPO
+100175,Emma,Garcia,1980-10-19,M,GA,Medicare Advantage
+100176,David,Garcia,2000-07-17,F,NC,HMO
+100177,Luis,Wilson,1969-06-05,F,FL,Medicare Advantage
+100178,Sofia,Davis,1950-06-20,F,FL,HMO
+100179,Sofia,Rodriguez,1950-06-02,F,TX,PPO
+100180,Laura,Rodriguez,1973-04-14,M,AZ,PPO
+100181,Laura,Garcia,2014-10-17,M,AZ,Medicare Advantage
+100182,Sofia,Smith,2001-12-05,M,TX,Medicare Advantage
+100183,Carlos,Lopez,2016-09-29,M,FL,EPO
+100184,Emma,Martinez,1945-06-07,M,GA,PPO
+100185,James,Rodriguez,1948-03-22,F,AZ,HMO
+100186,Maria,Martinez,1961-11-07,F,AZ,PPO
+100187,James,Wilson,1958-08-02,F,TX,EPO
+100188,Ana,Moore,1940-04-02,M,TX,PPO
+100189,Emma,Brown,2011-08-21,F,FL,HMO
+100190,Ana,Smith,1972-02-20,F,AZ,EPO
+100191,Maria,Johnson,1963-10-22,F,TX,Medicare Advantage
+100192,Emma,Garcia,2006-11-23,F,NC,Medicare Advantage
+100193,David,Wilson,1993-04-05,F,NC,PPO
+100194,Luis,Smith,2005-03-30,M,NC,HMO
+100195,Maria,Rodriguez,2016-01-06,M,NC,HMO
+100196,Carlos,Rodriguez,1946-08-05,F,GA,PPO
+100197,James,Johnson,1964-09-02,M,NC,EPO
+100198,Carlos,Wilson,1994-04-25,M,FL,HMO
+100199,Emma,Lopez,1978-08-01,M,TX,Medicare Advantage
+100200,David,Rodriguez,1975-10-09,M,FL,EPO
+100201,Laura,Martinez,1999-09-02,M,GA,PPO
+100202,Carlos,Garcia,1948-03-08,F,FL,Medicare Advantage
+100203,James,Martinez,2012-10-29,F,AZ,HMO
+100204,Luis,Wilson,1990-05-23,M,FL,Medicare Advantage
+100205,David,Davis,2017-11-17,F,GA,EPO
+100206,David,Garcia,1991-11-06,F,TX,Medicare Advantage
+100207,John,Garcia,1971-05-30,M,FL,EPO
+100208,Luis,Lopez,2012-06-02,M,AZ,HMO
+100209,Luis,Brown,1942-08-06,F,GA,EPO
+100210,David,Martinez,1940-07-19,F,TX,Medicare Advantage
+100211,James,Johnson,2006-06-23,F,FL,PPO
+100212,Laura,Davis,1980-09-12,M,TX,EPO
+100213,Sofia,Martinez,2009-09-10,F,FL,PPO
+100214,Ana,Moore,1944-06-18,F,GA,Medicare Advantage
+100215,Laura,Rodriguez,1994-06-18,M,NC,EPO
+100216,John,Wilson,1950-03-18,M,NC,HMO
+100217,Sofia,Moore,1983-08-28,M,FL,PPO
+100218,Laura,Moore,1944-11-30,F,TX,EPO
+100219,John,Johnson,2008-07-22,M,GA,EPO
+100220,James,Smith,1984-08-15,M,TX,PPO
+100221,Laura,Wilson,2003-02-16,F,AZ,EPO
+100222,James,Davis,2017-04-24,F,NC,HMO
+100223,Carlos,Garcia,2017-05-05,M,AZ,Medicare Advantage
+100224,Luis,Davis,2003-08-26,M,GA,HMO
+100225,Laura,Smith,1969-02-19,F,AZ,Medicare Advantage
+100226,David,Garcia,1979-03-07,F,TX,Medicare Advantage
+100227,Luis,Davis,1987-01-03,F,NC,EPO
+100228,David,Lopez,1969-11-17,F,FL,HMO
+100229,Emma,Wilson,1957-05-24,M,GA,PPO
+100230,John,Garcia,1953-02-19,M,TX,PPO
+100231,Luis,Johnson,2008-03-14,F,TX,Medicare Advantage
+100232,Carlos,Moore,2008-03-03,M,AZ,EPO
+100233,David,Johnson,1979-06-15,F,NC,Medicare Advantage
+100234,Sofia,Brown,1993-01-21,F,GA,HMO
+100235,Sofia,Rodriguez,1980-07-17,F,FL,EPO
+100236,Sofia,Garcia,1997-11-01,F,AZ,Medicare Advantage
+100237,Carlos,Moore,1989-09-23,F,NC,PPO
+100238,David,Moore,1982-09-02,F,FL,Medicare Advantage
+100239,James,Martinez,2004-01-31,F,AZ,PPO
+100240,Maria,Lopez,2003-06-26,M,NC,PPO
+100241,David,Martinez,1965-05-18,M,NC,EPO
+100242,Luis,Smith,2010-10-21,M,FL,EPO
+100243,James,Wilson,2000-11-10,M,GA,EPO
+100244,Luis,Johnson,1969-11-27,F,AZ,PPO
+100245,David,Brown,1998-11-09,M,TX,HMO
+100246,Sofia,Wilson,1973-10-17,M,TX,HMO
+100247,Laura,Wilson,1972-06-17,F,GA,EPO
+100248,Ana,Lopez,1970-08-28,M,TX,PPO
+100249,Ana,Johnson,1946-12-03,M,FL,HMO
+100250,David,Moore,1951-10-04,M,TX,PPO
+100251,Ana,Moore,2012-07-31,F,NC,HMO
+100252,Laura,Martinez,2000-09-05,F,NC,EPO
+100253,Carlos,Lopez,1987-11-28,F,GA,Medicare Advantage
+100254,John,Martinez,2000-11-07,M,NC,EPO
+100255,Laura,Wilson,1987-04-27,M,TX,PPO
+100256,Luis,Johnson,2018-04-27,M,FL,Medicare Advantage
+100257,David,Wilson,1949-03-15,F,GA,HMO
+100258,Ana,Brown,1980-04-23,F,NC,HMO
+100259,John,Rodriguez,2019-05-13,M,FL,Medicare Advantage
+100260,Maria,Davis,1985-01-13,M,TX,Medicare Advantage
+100261,James,Martinez,1960-02-22,F,GA,HMO
+100262,David,Johnson,1952-05-05,F,GA,Medicare Advantage
+100263,Ana,Rodriguez,1980-03-30,F,FL,HMO
+100264,Sofia,Lopez,2014-11-28,F,AZ,Medicare Advantage
+100265,James,Brown,1961-04-26,M,FL,HMO
+100266,John,Davis,1997-04-28,M,FL,HMO
+100267,Carlos,Moore,1988-02-03,F,AZ,PPO
+100268,Ana,Brown,1978-07-05,F,AZ,EPO
+100269,John,Moore,1977-05-16,F,FL,EPO
+100270,James,Wilson,1988-10-23,F,NC,Medicare Advantage
+100271,Maria,Davis,1973-06-28,M,FL,EPO
+100272,James,Martinez,1961-08-19,F,AZ,EPO
+100273,Ana,Smith,1971-08-10,M,TX,Medicare Advantage
+100274,Carlos,Johnson,2012-10-20,F,FL,Medicare Advantage
+100275,Maria,Brown,1958-01-31,F,TX,HMO
+100276,David,Brown,1986-03-28,M,AZ,Medicare Advantage
+100277,Sofia,Smith,2007-07-31,F,GA,EPO
+100278,Maria,Martinez,1964-07-05,F,GA,Medicare Advantage
+100279,Laura,Rodriguez,2020-04-05,M,GA,PPO
+100280,Carlos,Rodriguez,1972-12-15,M,FL,Medicare Advantage
+100281,James,Davis,1994-01-18,F,AZ,EPO
+100282,David,Garcia,1947-03-08,M,GA,EPO
+100283,Carlos,Moore,2004-05-20,M,TX,Medicare Advantage
+100284,David,Rodriguez,1943-10-19,M,AZ,Medicare Advantage
+100285,Sofia,Smith,1946-09-24,M,GA,PPO
+100286,Maria,Johnson,2016-02-20,M,FL,PPO
+100287,James,Lopez,2009-11-04,M,GA,Medicare Advantage
+100288,Luis,Smith,1994-04-14,F,NC,EPO
+100289,David,Rodriguez,2008-06-16,F,AZ,PPO
+100290,Emma,Martinez,1975-09-16,M,GA,PPO
+100291,James,Smith,2005-12-31,F,NC,Medicare Advantage
+100292,Emma,Garcia,1963-06-26,M,NC,PPO
+100293,Luis,Brown,2002-04-05,M,TX,HMO
+100294,Ana,Garcia,1980-07-21,F,NC,HMO
+100295,David,Martinez,2003-08-28,F,AZ,EPO
+100296,Sofia,Johnson,2003-11-10,F,GA,PPO
+100297,James,Lopez,2011-01-22,F,TX,Medicare Advantage
+100298,Maria,Martinez,1989-09-14,M,NC,PPO
+100299,Luis,Garcia,1945-11-24,M,NC,Medicare Advantage
+100300,Emma,Davis,2009-01-01,M,AZ,HMO
+100301,Ana,Martinez,1997-08-17,F,NC,Medicare Advantage
+100302,Emma,Martinez,1951-07-07,F,TX,Medicare Advantage
+100303,Emma,Smith,2014-08-03,F,AZ,PPO
+100304,Sofia,Johnson,1954-07-13,M,TX,EPO
+100305,Emma,Brown,2015-11-22,F,GA,PPO
+100306,Emma,Brown,1951-03-25,M,AZ,HMO
+100307,Emma,Johnson,1993-02-03,F,TX,EPO
+100308,Luis,Smith,2014-01-13,F,FL,HMO
+100309,Luis,Brown,1998-06-01,F,AZ,Medicare Advantage
+100310,Luis,Smith,1984-09-05,M,GA,Medicare Advantage
+100311,John,Davis,1966-09-07,M,FL,HMO
+100312,Ana,Rodriguez,1977-04-15,M,NC,PPO
+100313,David,Moore,1952-11-20,M,GA,EPO
+100314,Laura,Johnson,2008-03-29,M,AZ,HMO
+100315,David,Lopez,1981-11-06,F,GA,Medicare Advantage
+100316,John,Johnson,1948-09-07,F,GA,Medicare Advantage
+100317,Luis,Davis,1962-04-10,F,GA,EPO
+100318,John,Johnson,1984-09-13,M,NC,EPO
+100319,Carlos,Smith,1948-01-29,M,AZ,Medicare Advantage
+100320,John,Lopez,1992-05-02,M,FL,HMO
+100321,Sofia,Rodriguez,1993-08-09,M,GA,HMO
+100322,James,Davis,1952-01-06,M,GA,Medicare Advantage
+100323,David,Smith,1975-12-09,F,AZ,PPO
+100324,David,Wilson,1965-11-21,F,NC,Medicare Advantage
+100325,Emma,Brown,2014-01-15,F,TX,HMO
+100326,Laura,Martinez,2011-04-25,M,AZ,EPO
+100327,Ana,Lopez,1994-01-18,M,AZ,HMO
+100328,Maria,Smith,1952-04-17,M,NC,Medicare Advantage
+100329,Ana,Moore,2020-02-16,F,GA,EPO
+100330,Ana,Davis,1995-04-23,M,AZ,EPO
+100331,Emma,Wilson,1987-10-04,M,AZ,EPO
+100332,Carlos,Smith,1973-01-17,M,FL,Medicare Advantage
+100333,Luis,Brown,2011-06-25,F,AZ,Medicare Advantage
+100334,Sofia,Moore,1991-10-27,F,FL,Medicare Advantage
+100335,Ana,Wilson,1996-06-06,M,TX,PPO
+100336,Maria,Moore,2002-11-05,F,TX,HMO
+100337,Carlos,Martinez,1977-07-27,F,NC,PPO
+100338,Laura,Wilson,2009-07-11,M,FL,PPO
+100339,Emma,Lopez,1990-04-27,M,NC,Medicare Advantage
+100340,David,Johnson,1981-03-28,M,AZ,EPO
+100341,Sofia,Moore,1983-06-09,F,TX,EPO
+100342,Emma,Brown,1960-03-04,M,GA,PPO
+100343,Carlos,Martinez,1983-01-17,M,AZ,EPO
+100344,Sofia,Garcia,1991-06-13,M,NC,EPO
+100345,Ana,Brown,1943-10-10,M,FL,EPO
+100346,Carlos,Brown,2007-01-17,M,TX,PPO
+100347,Emma,Brown,1990-06-03,M,TX,HMO
+100348,Luis,Moore,1961-06-19,F,FL,PPO
+100349,John,Smith,1948-12-27,M,GA,Medicare Advantage
+100350,James,Johnson,1940-06-18,F,NC,Medicare Advantage
+100351,Carlos,Lopez,2007-10-25,M,GA,EPO
+100352,Maria,Garcia,1998-07-09,F,AZ,HMO
+100353,Ana,Davis,2019-02-24,F,FL,Medicare Advantage
+100354,Carlos,Johnson,2007-03-13,M,FL,HMO
+100355,Sofia,Moore,1994-01-28,F,GA,EPO
+100356,Carlos,Wilson,1987-01-14,M,TX,Medicare Advantage
+100357,Sofia,Lopez,2012-07-24,F,GA,PPO
+100358,Carlos,Brown,2004-06-20,F,FL,EPO
+100359,Sofia,Moore,2000-07-02,F,TX,Medicare Advantage
+100360,Laura,Wilson,1969-06-02,F,NC,HMO
+100361,Ana,Johnson,1982-11-01,M,TX,HMO
+100362,Sofia,Davis,1961-02-16,M,GA,EPO
+100363,Sofia,Moore,2004-11-07,F,GA,EPO
+100364,John,Smith,1999-11-29,F,NC,EPO
+100365,Ana,Davis,2001-07-20,M,FL,EPO
+100366,David,Moore,1959-10-24,F,TX,Medicare Advantage
+100367,Ana,Rodriguez,2007-01-30,M,NC,Medicare Advantage
+100368,Emma,Lopez,2008-05-07,F,AZ,HMO
+100369,Emma,Rodriguez,1987-05-21,M,FL,HMO
+100370,Maria,Wilson,2020-12-31,F,AZ,PPO
+100371,Ana,Martinez,2016-08-28,M,FL,PPO
+100372,Luis,Rodriguez,1948-02-27,M,FL,Medicare Advantage
+100373,Ana,Wilson,1977-04-08,M,AZ,HMO
+100374,Emma,Rodriguez,2000-05-10,M,FL,Medicare Advantage
+100375,Sofia,Smith,2006-11-28,F,AZ,HMO
+100376,Maria,Davis,1970-11-28,F,AZ,HMO
+100377,James,Rodriguez,1942-11-05,M,NC,PPO
+100378,Ana,Davis,1973-08-05,M,NC,Medicare Advantage
+100379,Laura,Garcia,2001-04-01,F,GA,HMO
+100380,Ana,Wilson,1975-04-06,F,TX,HMO
+100381,Maria,Brown,1981-07-15,M,AZ,Medicare Advantage
+100382,John,Lopez,1981-04-28,M,TX,EPO
+100383,John,Garcia,1942-11-21,M,AZ,HMO
+100384,John,Lopez,1946-01-13,F,AZ,HMO
+100385,Carlos,Moore,2000-04-15,F,TX,HMO
+100386,Laura,Rodriguez,1961-01-08,F,FL,PPO
+100387,Emma,Brown,1961-01-03,M,AZ,EPO
+100388,John,Brown,2018-08-12,F,AZ,PPO
+100389,Laura,Brown,1964-09-07,F,AZ,PPO
+100390,Laura,Wilson,1984-06-18,F,GA,Medicare Advantage
+100391,Emma,Martinez,2002-06-20,M,NC,PPO
+100392,Sofia,Davis,1956-06-30,M,TX,PPO
+100393,Sofia,Johnson,2012-04-15,M,FL,Medicare Advantage
+100394,Laura,Wilson,1987-07-19,F,NC,PPO
+100395,Sofia,Lopez,1969-08-18,F,NC,EPO
+100396,James,Wilson,2005-01-02,F,FL,EPO
+100397,Laura,Moore,1994-02-02,F,FL,PPO
+100398,Luis,Wilson,1959-06-21,M,TX,EPO
+100399,Sofia,Smith,1959-01-01,F,FL,Medicare Advantage
+100400,John,Moore,2003-02-20,F,NC,PPO
+100401,Emma,Martinez,2009-07-29,M,NC,Medicare Advantage
+100402,Emma,Martinez,1967-09-02,M,GA,Medicare Advantage
+100403,Carlos,Garcia,2012-01-09,M,GA,PPO
+100404,David,Martinez,1977-02-18,F,AZ,PPO
+100405,Ana,Smith,1963-05-25,M,GA,PPO
+100406,John,Martinez,1960-08-20,M,AZ,PPO
+100407,Carlos,Wilson,1998-09-23,M,GA,Medicare Advantage
+100408,Carlos,Rodriguez,1955-02-03,M,TX,PPO
+100409,Emma,Rodriguez,1956-07-05,F,AZ,HMO
+100410,James,Smith,2008-07-27,F,NC,PPO
+100411,John,Garcia,2003-06-11,F,FL,PPO
+100412,Emma,Rodriguez,1973-06-25,F,AZ,Medicare Advantage
+100413,Carlos,Smith,1940-08-04,M,FL,HMO
+100414,Emma,Brown,1988-01-24,M,FL,Medicare Advantage
+100415,Ana,Garcia,1948-08-22,F,TX,PPO
+100416,Luis,Wilson,1962-08-24,M,GA,Medicare Advantage
+100417,James,Martinez,1976-06-04,M,AZ,PPO
+100418,John,Brown,2001-05-14,F,FL,HMO
+100419,Laura,Davis,1973-11-02,M,FL,HMO
+100420,Ana,Garcia,1984-11-04,M,GA,HMO
+100421,Emma,Smith,1960-08-11,F,AZ,Medicare Advantage
+100422,Sofia,Smith,1946-09-02,M,AZ,HMO
+100423,Ana,Martinez,1941-05-28,F,AZ,PPO
+100424,Laura,Garcia,1966-11-06,F,AZ,PPO
+100425,Luis,Davis,2000-09-27,M,NC,PPO
+100426,James,Wilson,2006-11-17,M,FL,HMO
+100427,Laura,Lopez,2015-03-29,F,GA,Medicare Advantage
+100428,David,Smith,1996-11-20,M,NC,Medicare Advantage
+100429,John,Martinez,1989-08-12,M,NC,PPO
+100430,Luis,Davis,1947-09-09,M,TX,HMO
+100431,James,Brown,1953-11-01,M,TX,Medicare Advantage
+100432,David,Martinez,1949-07-23,F,FL,EPO
+100433,Carlos,Martinez,2008-04-20,M,FL,PPO
+100434,James,Johnson,1978-08-31,M,AZ,Medicare Advantage
+100435,James,Smith,1948-01-15,M,AZ,HMO
+100436,Luis,Moore,2010-05-17,M,NC,HMO
+100437,Sofia,Davis,1974-10-16,F,AZ,PPO
+100438,Luis,Wilson,1955-03-19,M,TX,PPO
+100439,Sofia,Brown,1964-01-30,M,TX,HMO
+100440,Ana,Davis,1964-10-03,M,GA,Medicare Advantage
+100441,James,Martinez,1962-07-31,F,NC,PPO
+100442,Carlos,Garcia,1952-02-26,M,FL,Medicare Advantage
+100443,David,Moore,1974-01-30,M,NC,EPO
+100444,Laura,Moore,1952-03-18,M,GA,PPO
+100445,Carlos,Martinez,1955-12-08,M,GA,EPO
+100446,Carlos,Moore,2010-02-25,F,GA,Medicare Advantage
+100447,Sofia,Davis,1972-09-29,F,AZ,PPO
+100448,Luis,Wilson,1956-02-21,F,NC,PPO
+100449,Carlos,Brown,2014-07-30,F,NC,Medicare Advantage
+100450,Ana,Brown,1961-09-17,M,TX,Medicare Advantage
+100451,Laura,Garcia,1980-04-15,M,AZ,Medicare Advantage
+100452,Emma,Wilson,2018-01-07,M,AZ,HMO
+100453,David,Wilson,1993-04-10,F,FL,PPO
+100454,David,Johnson,1998-01-16,F,AZ,Medicare Advantage
+100455,David,Davis,1949-07-03,F,FL,EPO
+100456,John,Wilson,2007-01-01,F,NC,EPO
+100457,Laura,Rodriguez,2009-04-16,F,GA,HMO
+100458,Carlos,Garcia,1966-07-03,M,FL,HMO
+100459,Ana,Martinez,1967-12-25,M,NC,PPO
+100460,Emma,Rodriguez,1971-04-01,M,FL,Medicare Advantage
+100461,Carlos,Martinez,1946-01-10,M,FL,HMO
+100462,Maria,Martinez,1998-02-17,F,TX,PPO
+100463,Emma,Johnson,1989-07-06,F,GA,Medicare Advantage
+100464,Carlos,Lopez,2011-07-27,M,TX,PPO
+100465,Laura,Davis,1942-08-14,F,NC,Medicare Advantage
+100466,Laura,Smith,2003-03-23,F,TX,EPO
+100467,James,Moore,1949-02-16,F,GA,EPO
+100468,John,Rodriguez,1950-03-23,M,NC,EPO
+100469,Luis,Davis,1994-11-04,M,AZ,HMO
+100470,David,Martinez,2015-11-08,M,AZ,PPO
+100471,Sofia,Moore,1992-12-11,F,TX,EPO
+100472,James,Lopez,1967-05-25,F,TX,EPO
+100473,Ana,Wilson,1974-11-07,M,AZ,PPO
+100474,Luis,Davis,1977-12-14,F,NC,PPO
+100475,Emma,Johnson,1983-12-05,M,TX,PPO
+100476,David,Rodriguez,1995-07-27,F,GA,HMO
+100477,Carlos,Johnson,1957-07-03,M,AZ,Medicare Advantage
+100478,Laura,Rodriguez,1977-04-15,M,NC,PPO
+100479,James,Moore,1942-10-08,F,GA,HMO
+100480,Sofia,Lopez,1988-03-25,M,TX,Medicare Advantage
+100481,Luis,Rodriguez,1989-04-26,F,AZ,HMO
+100482,Sofia,Wilson,2013-11-10,M,AZ,HMO
+100483,Carlos,Wilson,1959-08-10,M,FL,PPO
+100484,Sofia,Smith,1980-05-06,M,GA,HMO
+100485,Carlos,Garcia,2009-08-01,F,TX,EPO
+100486,Luis,Davis,1954-11-21,F,TX,PPO
+100487,Maria,Moore,1971-06-22,M,AZ,PPO
+100488,David,Brown,1965-12-15,M,AZ,HMO
+100489,Ana,Davis,1945-04-26,M,TX,PPO
+100490,John,Johnson,2003-10-27,M,TX,Medicare Advantage
+100491,Carlos,Johnson,1991-10-21,M,NC,Medicare Advantage
+100492,Carlos,Garcia,1996-11-04,F,NC,EPO
+100493,David,Rodriguez,1983-10-14,M,AZ,HMO
+100494,James,Rodriguez,1996-12-14,M,FL,Medicare Advantage
+100495,John,Davis,2013-12-31,F,NC,EPO
+100496,David,Brown,1970-04-20,F,AZ,Medicare Advantage
+100497,David,Smith,1944-02-14,F,NC,HMO
+100498,James,Johnson,1979-08-04,M,FL,Medicare Advantage
+100499,John,Johnson,2019-02-21,M,TX,EPO
+100500,James,Martinez,1962-06-18,F,GA,PPO
