@@ -52,4 +52,49 @@ flowchart LR
     OPS --> CE["claim_edits<br/>one rule catch"]
     OPS --> OP["overpayments<br/>one overpaid claim"]
     FIN --> FL["finance_ledger<br/>one accounting entry"]
+
+
 ```
+
+
+## Results
+
+The dashboard has 4 pages, built by `scripts/make_charts.py` from the SQL views in `sql/10_views.sql`.
+
+### Overview
+![Overview](images/page0_overview.png)
+
+| Area | Result | Target (assumed) | Status |
+|---|---|---|---|
+| Net edit savings | $388,473 | $390,000 ($30K × 13 months) | Close (−0.4%) |
+| Recovery rate | 46.1% | 60% | Below (−13.9 pts) |
+| Still to recover | $31,795 in 101 cases | — | 68% is over 6 months old |
+| Ops vs finance gap | $13,523 (3.2% of savings) | 1% | Above tolerance |
+
+### 1. Edit savings
+![Edit savings](images/page1_savings.png)
+
+AGE-PROC saves the most ($51.4K) but is also overturned the most on appeal (13.8%). The inactive rule MOD-59 still created 8 edits.
+
+### 2. Overpayment recovery
+![Recovery](images/page2_recovery.png)
+
+Of $75,336 overpaid, $34,733 came back, $8,808 was written off and $31,795 is still open. 72 cases are open for more than 6 months.
+
+### 3. Ops vs finance reconciliation
+![Reconciliation](images/page3_reconciliation.png)
+
+Finance is $13,522.87 below operations. The gap is 100% explained: 24 missing postings, 29 wrong amounts and 10 postings for unknown claims. 22 more postings were late (timing only).
+
+> Targets are assumed for this demo. All data is synthetic.
+
+
+## How to run
+
+1. **Database (SSMS):** run `sql/01_create_database.sql`, then `02` to `05` (tables and data load), then `10_views.sql`.
+2. **Python environment (PowerShell):** `python -m venv .venv`, then `.\.venv\Scripts\Activate.ps1`, then `python -m pip install -r requirements.txt`
+3. **Connection:** set `SERVER` at the top of `scripts/make_charts.py` to your SQL Server name.
+4. **Build the dashboard:** `python scripts\make_charts.py` saves the 4 PNG pages to `images/`.
+5. **Shorter period (optional):** `python scripts\make_charts.py --start 2025-01-01 --end 2025-06-30`
+
+Needs SQL Server 2019 or newer, ODBC Driver 18 for SQL Server and Python 3.10+.
